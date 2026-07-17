@@ -30,6 +30,8 @@ You also need **ffmpeg** installed on your system (required by both Whisper and 
 - Ubuntu: `sudo apt install ffmpeg`
 - Windows: download from ffmpeg.org and add to PATH
 
+## HF_TOKEN=hf_your_token_here
+
   ## Usage
 
 ```bash
