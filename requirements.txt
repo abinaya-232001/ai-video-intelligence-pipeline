@@ -1,0 +1,9 @@
+yt-dlp>=2024.1.0
+openai-whisper>=20231117
+transformers>=4.38.0
+torch>=2.1.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+moviepy>=1.0.3
+tqdm>=4.66.0
+python-dotenv
